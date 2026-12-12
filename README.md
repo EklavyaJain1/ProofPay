@@ -3,6 +3,8 @@ A complete local MVP for controlled agent service purchases, built for Code Rela
 Light mint/coral UI, GSAP motion, and a Three.js payment scene.
 
 ## Start
+On Windows, double-click **Start-ProofPay.cmd** and keep its console open. It builds and starts the frontend and backend together. Check http://127.0.0.1:5175/api/health if the browser reports an unavailable backend.
+
 Use Node.js 24 or later.
 ```sh
 npm install
@@ -40,7 +42,7 @@ The dev server prints its own local port. Both include the backend.
 
 ## Honest integration boundaries
 The active payment engine is a local SQLite demo-credit ledger. It is not a blockchain.
-The contract is tested separately and is not connected to the UI or deployed publicly.
+Spending controls includes a separate local contract demonstration: the backend deploys to an ephemeral EVM, submits an explicitly approved synthetic payment, and verifies the seller event and balance. It is not deployed publicly.
 Credits have no monetary value. There is no real wallet or real-money path.
 The app is local-only; it is not a multi-user production service ready for internet hosting.
 
@@ -50,7 +52,7 @@ The browser gets only public keys, claims and signatures.
 The local app is the trust authority; this is not a decentralized trust deployment.
 
 Default extraction and provider selection are deterministic, not an LLM.
-Optional Ollama integration is implemented but requires an installed, running model.
+Optional Ollama integration requires a running model. An Adaption Responses API adapter is also included and requires a backend API key. See docs/integrations.md.
 No Soulverse SDK, credentials, biometric check, cloud AI key or public testnet wallet is present.
 
 ## Supported invoice formats
@@ -92,6 +94,7 @@ Review model-extracted data against the source; a signature proves origin/integr
 npm test
 npm run test:browser
 npm run test:contract
+npm run test:chain-integration
 npm run contracts:compile
 npm run build
 npm audit

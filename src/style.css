@@ -48,3 +48,4 @@ dialog details summary{font-size:11px;color:#81996f;cursor:pointer}
 @media(max-width:680px){.invoice-editor summary span{display:block;margin:7px 0 0}.auto-provider{font-size:10px}.auto-provider span{font-size:8px}.integration-list>div{font-size:10px}.event-row strong{font-size:10px}.event-row time{font-size:8px}}
 
 .right-stack{align-self:start}.allowance-card{flex:none}.local-status h2{line-height:1.5;margin:12px 0}.local-status p{font-size:11px}.local-status>div{display:flex;align-items:center;gap:8px;font-size:10px;color:#809273;padding:9px 0}.local-status .text-button{margin-top:18px}
+.chain-lab{padding:20px;border:1px solid #dbe8d9;border-radius:10px;background:#f8fbf5;margin:22px 0}.chain-lab h3{font-size:14px}.chain-lab p{font-size:11px}.chain-lab dt{font-size:10px;color:#819476;margin-top:12px}.chain-lab dd{font-size:11px;margin:6px 0;overflow-wrap:anywhere}.chain-lab code{font-size:10px}

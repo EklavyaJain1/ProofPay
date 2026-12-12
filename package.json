@@ -11,7 +11,8 @@
     "test:browser": "node tests/browser.mjs",
     "start": "node --env-file-if-exists=.env server/start.js",
     "test:contract": "node tests/contract.mjs",
-    "contracts:compile": "node scripts/compile.mjs"
+    "contracts:compile": "node scripts/compile.mjs",
+    "test:chain-integration": "node tests/chain-integration.mjs"
   },
   "dependencies": {
     "gsap": "^3.14.2",

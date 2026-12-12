@@ -28,6 +28,7 @@ if(req.method==='POST'&&path==='/api/decline')return send(res,200,service.declin
 if(req.method==='POST'&&path==='/api/provider-status'){if(typeof input.revoked!=='boolean')throw new Error('Invalid credential status.');return send(res,200,service.revokeProvider(id,input.providerId,input.revoked))}
 if(req.method==='POST'&&path==='/api/reset')return send(res,200,service.reset(id));
 if(req.method==='POST'&&path==='/api/verify-receipt')return send(res,200,service.verifyReceipt(id,input.receiptId));
+if(req.method==='POST'&&path==='/api/chain-demo'){const {runLocalChainSettlement}=await import('./chain.js');return send(res,200,await runLocalChainSettlement(input))}
 return send(res,404,{error:'API route not found.'});
 }catch(error){const message=error.name==='TimeoutError'?'The local model took too long. No payment was made.':error.message;send(res,400,{error:message})}
 }

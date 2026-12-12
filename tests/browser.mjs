@@ -20,7 +20,7 @@ await page.click('#review');await page.click('#approve');await expect(page.locat
 await page.click('[data-verify]');await expect(page.locator('[data-verify]')).toContainText('verified');
 await page.screenshot({path:'tmp/screenshots/receipt.png'});
 await page.click('[data-close]');await page.reload({waitUntil:'networkidle'});await page.click('[data-view="transactions"]');await expect(page.locator('tbody tr')).toHaveCount(1);
-await page.click('[data-view="controls"]');await page.fill('#limit','10');await page.click('button[type="submit"]');await expect(page.locator('#toast')).toContainText('saved');await page.click('#permissions');await expect(page.locator('#permissions')).toHaveAttribute('aria-checked','false');
+await page.click('[data-view="controls"]');await page.click('#chain-run');await expect(page.locator('#chain-result')).toContainText('Seller confirmed payment',{timeout:60000});await page.fill('#limit','10');await page.click('button[type="submit"]');await expect(page.locator('#toast')).toContainText('saved');await page.click('#permissions');await expect(page.locator('#permissions')).toHaveAttribute('aria-checked','false');
 await page.click('[data-view="overview"]');await page.click('#review');await expect(page.locator('#task-error')).toContainText('paused');
 await page.click('[data-view="controls"]');await page.click('#permissions');await expect(page.locator('#permissions')).toHaveAttribute('aria-checked','true');
 await page.click('[data-view="agents"]');await page.click('[data-credential="folio"]');await page.click('[data-revoke="folio"]');await expect(page.locator('.agent-card').first()).toContainText('Revoked');

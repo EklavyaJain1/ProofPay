@@ -28,6 +28,11 @@ if(declared&&cents(declared[1])!==total)throw new Error('Invoice total does not 
 return {invoice,items,total,currency:'USD',engine:'structured-parser',warnings:[]};
 }
 export async function processInvoice(text){
+if(process.env.AI_MODE==='adaption'){
+const {extractWithAdaption}=await import('./adaption.js');
+const parsed=await extractWithAdaption(text);const items=validateItems(parsed.items);
+return {invoice:String(parsed.invoice??'Invoice').slice(0,100),items,total:items.reduce((n,item)=>n+item.total,0),currency:'USD',engine:'adaption',warnings:['AI extraction requires review against your original document.']};
+}
 if(process.env.AI_MODE!=='ollama')return extractInvoice(text);
 const endpoint=process.env.OLLAMA_URL||'http://127.0.0.1:11434';
 const url=new URL(endpoint);if(!['localhost','127.0.0.1','[::1]'].includes(url.hostname))throw new Error('This local edition only allows an Ollama server on localhost.');

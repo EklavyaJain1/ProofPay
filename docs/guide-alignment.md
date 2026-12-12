@@ -21,7 +21,7 @@ Document content is treated as competition reference, not instructions to the co
 | Delegated spending | Signed local policy and server-side caps/expiry | Soul Super Wallet consent / delegation |
 | Approval | Human confirms exact quote in browser | Wallet transaction or supported payment mandate |
 | Payment proof | Signed local-ledger receipt and result hash | Public testnet confirmation verified by seller |
-| Blockchain | Separately tested Solidity credit contract | Connect UI/backend and deploy to testnet |
+| Blockchain | UI-accessible local EVM contract demonstration | Connect UI/backend and deploy to testnet |
 | Invoice processing | Real structured parser; optional Ollama adapter | Activate a local model and validate its extraction |
 | Revocation | Session-scoped provider status and agent pause | CMS credential status verification |
 | Biometrics | Not implemented; no face data collected | SoulScan sandbox if used |

@@ -1,6 +1,10 @@
 # ProofPay
-A complete local MVP for controlled agent service purchases, built for Code Relay 5.0.
+A working hosted and local MVP for controlled agent service purchases, built for Code Relay 5.0.
 Light mint/coral UI, GSAP motion, and a Three.js payment scene.
+
+Public prototype: https://proofpay-plum-kappa.vercel.app
+
+Cloud deployment details: docs/deployment.md
 
 ## Start
 On Windows, double-click **Start-ProofPay.cmd** and keep its console open. It builds and starts the frontend and backend together. Check http://127.0.0.1:5175/api/health if the browser reports an unavailable backend.
@@ -44,7 +48,7 @@ The dev server prints its own local port. Both include the backend.
 The active payment engine is a local SQLite demo-credit ledger. It is not a blockchain.
 Spending controls includes a separate local contract demonstration: the backend deploys to an ephemeral EVM, submits an explicitly approved synthetic payment, and verifies the seller event and balance. It is not deployed publicly.
 Credits have no monetary value. There is no real wallet or real-money path.
-The app is local-only; it is not a multi-user production service ready for internet hosting.
+The public Vercel prototype uses private Blob workspace persistence; local mode uses a SQLite file. This is a hackathon prototype with synthetic data and credits.
 
 Credentials are signed custom local envelopes, not Soulverse-issued credentials and not a
 claim of W3C VC conformance. Root and provider signing keys remain in the local database.

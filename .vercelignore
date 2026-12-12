@@ -1,0 +1,10 @@
+.git
+node_modules
+tmp
+output
+.data
+artifacts
+test-results
+.env*
+!.env.example
+

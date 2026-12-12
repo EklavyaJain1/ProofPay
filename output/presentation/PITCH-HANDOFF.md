@@ -2,30 +2,35 @@
 
 Saved editable Spaces presentation:
 - Page ID: page_708f927c203c8191b71e4f0178548104
-- Artifact reference: artifact_external_3c0a9c64-d630-4bd6-9c60-1c1f8d528e0c
+- Artifact reference: artifact_external_29fc91ba-606e-4b31-9736-4010c4a28136
 - Page URI: page://page_708f927c203c8191b71e4f0178548104
 
-The deck follows the supplied Code Relay template and preserves its cover, typography,
-backgrounds, logos, section numbering and team layout. The optional organizer-contact
-slide was removed. Two copies of the supplied body layout cover the 30-hour plan and demo.
+Prototype: https://proofpay-plum-kappa.vercel.app
+Source: https://github.com/EklavyaJain1/ProofPay
 
-Eight slides:
-1. ProofPay cover
+The deck follows the supplied Code Relay template and preserves its cover, typography,
+backgrounds, logos and section numbering. The optional organizer-contact page was removed
+during initial authoring. At the user's later explicit request, the final roster slide was
+also removed. Team name, members and academic details now appear compactly on the cover.
+
+Seven slides:
+1. ProofPay cover and team
 2. Problem statement and first user
 3. Product workflow and human confirmation
 4. Technology contribution and business hypothesis
 5. Tech stack and integration boundaries
 6. 30-hour Round 2 build plan
-7. Working prototype and GitHub repository
-8. Registered team roster
+7. Working prototype, clickable public demo and GitHub source
 
-All eight slides were rendered and inspected. Current implementation is described as
-a persistent local credit ledger plus a separate local Hardhat contract lab. Optional
-Ollama and Adaption adapters require configuration. No live Soulverse or public-testnet
-deployment is claimed. Sources and presenter context are in speaker notes.
+All seven slides were rendered and inspected, including the final cover and public-link
+updates. No registration placeholders or obsolete organizer-contact slide remain.
 
-The registered team name and roster are complete in the saved deck. Contact details appear only in the presentation and are intentionally omitted from this public handoff.
+The hosted demo uses private Vercel Blob workspace snapshots and synthetic demo credits.
+The native Hardhat contract lab remains available in the local source. Optional Ollama
+and Adaption adapters require configuration. No live Soulverse or public blockchain
+settlement is claimed. Sources and presenter context are in the speaker notes.
+
+Registered team details are complete in the saved deck. The shared contact appears only
+in the presentation and is intentionally omitted from this public GitHub handoff.
 You can export the saved Spaces presentation to PPTX through its UI.
-
-
 

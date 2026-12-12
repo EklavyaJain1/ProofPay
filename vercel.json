@@ -1,0 +1,9 @@
+{
+  "$schema":"https://openapi.vercel.sh/vercel.json",
+  "framework":"vite",
+  "buildCommand":"npm run build",
+  "outputDirectory":"dist",
+  "functions":{"api/index.js":{"maxDuration":60,"excludeFiles":"{tmp/**,output/**,node_modules/hardhat/**,node_modules/@nomicfoundation/**,node_modules/solc/**,node_modules/ethers/**}"}},
+  "rewrites":[{"source":"/api/:path*","destination":"/api"}]
+}
+
